@@ -7,8 +7,8 @@ What the game log shows (lines of `logs/latest.log`):
 ```
 [09Nov2026 22:14:34.725] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher running: args [--fml.neoForgeVersion, 21.1.265, --fml.fmlVersion, 4.0.45, --fml.mcVersion, 1.21.1, --fml.neoFormVersion, 20240808.144430, --launch
 [09Nov2026 22:14:35.945] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "client-1.21.1-20240808.144430-srg.jar" [locator: production client provider +net.neoforged:neoforge:21.1.265:client]
-[09Nov2026 22:14:35.989] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "neoforge-21.1.265-universal.jar" [locator: PathBasedLocator[name=neoforge, paths=[C:\Users\casey\AppData\Local\imc-installs\ne
-[09Nov2026 22:14:36.003] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "barelypowered-mc1.21.1-2026.11.3.jar" [locator: {mods folder locator at C:\Users\casey\AppData\Local\imc-installs\neoforge-1.2
+[09Nov2026 22:14:35.989] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "neoforge-21.1.265-universal.jar" [locator: PathBasedLocator[name=neoforge, paths=[%USERPROFILE%\AppData\Local\imc-installs\ne
+[09Nov2026 22:14:36.003] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "barelypowered-mc1.21.1-2026.11.3.jar" [locator: {mods folder locator at %USERPROFILE%\AppData\Local\imc-installs\neoforge-1.2
 [09Nov2026 22:14:36.238] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "barelycables-mc1.21.1-2026.11.2.jar" [parent: barelypowered-mc1.21.1-2026.11.3.jar, locator: jarinjar, reader: mod manifest]
 		BarelyCables 2026.11.2 (barelycables)
 		BarelyPowered 2026.11.3 (barelypowered)

@@ -28,7 +28,7 @@ OWN_ERROR = re.compile(r"barelypowered.*(Exception|Error)|(Exception|Error).*com
 
 
 GIT_BASH = r"C:\Program Files\Git\usr\bin\bash.exe"
-SLOT = "/c/Users/casey/.claude/tools/gradle-slot.sh"
+SLOT = (__import__("os").path.expanduser("~").replace("\\", "/") + '/.claude/tools/gradle-slot.sh')
 
 
 def check(layer):

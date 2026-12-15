@@ -38,7 +38,7 @@ def check(layer):
     log = []
     env = dict(os.environ, BARELYCABLES_SELFTEST="1")
     # One Gradle build at a time on this PC: the slot wrapper (Git bash, not WSL bash) waits for its turn; the timeout restarts once it has one.
-    proc = subprocess.Popen([r"C:\Program Files\Git\usr\bin\bash.exe", "/c/Users/casey/.claude/tools/gradle-slot.sh", "./gradlew", "runServer",
+    proc = subprocess.Popen([r"C:\Program Files\Git\usr\bin\bash.exe", (__import__("os").path.expanduser("~").replace("\\", "/") + '/.claude/tools/gradle-slot.sh'), "./gradlew", "runServer",
                              "--no-daemon", "-q", "-PdevTools"], cwd=folder, env=env,
                             stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, errors="replace")
 
