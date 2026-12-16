@@ -1,0 +1,14 @@
+{
+  "id": "barelypowered",
+  "name": "BarelyPowered",
+  "curseforge": {
+    "project_id": 1785309
+  },
+  "subprojects": [
+    "barelycables"
+  ],
+  "forbidden_in_jar": "/dev/|SelfTest|ShotTour|test_energy",
+  "after_collect": [
+    "cab=\"barelycables/$MODULE\"\nchmod +x \"$cab/gradlew\"\n(cd \"$cab\" && ./gradlew build --no-daemon)\ncv=$(sed -n 's/^mod_version=//p' \"$cab/gradle.properties\" | tr -d '\\r')\ncj=$(ls \"$cab\"/build/libs/*.jar | grep -F -- \"$cv\" | grep -vE -- '-(sources|dev|javadoc|slim|all)\\.jar$' | head -1)\nif unzip -l \"$cj\" | grep -E \"/dev/|SelfTest|ShotTour|test_energy\"; then echo \"dev files in $cj\"; exit 1; fi\npython3 scripts/nest_cables.py \"$JAR\" \"$cj\" --range \"[$cv,)\""
+  ]
+}
