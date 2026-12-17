@@ -203,12 +203,7 @@ const ASSETS = {
     r.append(iconImg(104));
     r.append(el("div", {style: "display:flex;flex-direction:column;align-items:flex-start;gap:11px;flex:1"},
       half(pixelText("BarelyPowered", 8)),
-      el("div", {class: "tag", style: "font-size:16px"}, "Generators only. ", el("b", {}, "Power for any cable mod.")),
-      el("div", {class: "meta", style: "gap:6px"},
-        el("span", {class: "pill on", style: "font-size:11px;padding:3px 9px"}, "Forge"),
-        el("span", {class: "pill on", style: "font-size:11px;padding:3px 9px"}, "NeoForge"),
-        el("span", {class: "pill", style: "font-size:11px;padding:3px 9px"}, "Forge Energy out"),
-        el("span", {class: "pill", style: "font-size:11px;padding:3px 9px"}, "7 generators"))));
+      el("div", {class: "tag", style: "font-size:21px"}, "Generators only. ", el("b", {}, "Power for any cable mod."))));
     const row = el("div", {style: "display:flex;gap:8px"});
     for (const g of [GENS[1], GENS[3], GENS[4]]) row.append(block(g[0], 54));
     r.append(row);
@@ -217,7 +212,7 @@ const ASSETS = {
     r.style.cssText += "display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;text-align:center";
     r.append(iconImg(220));
     r.append(pixelText("BarelyPowered", 9));
-    r.append(el("div", {class: "tag"}, "Generators for Forge and NeoForge. No cables, no machines, just power."));
+    r.append(el("div", {class: "tag"}, "Generators. No cables, no machines, just power."));
   }],
   features: [1920, 1080, (r) => {
     r.style.cssText += "display:flex;flex-direction:column;align-items:center;justify-content:center;padding:30px 70px;gap:44px";
@@ -228,9 +223,7 @@ const ASSETS = {
     for (const g of GENS) grid.append(card(g, 130, 1.12));
     r.append(grid);
     r.append(el("div", {class: "meta"},
-      el("span", {class: "pill on"}, "Forge"), el("span", {class: "pill on"}, "NeoForge"),
-      el("span", {class: "pill"}, "Works with any cable mod"), el("span", {class: "pill"}, "Every number in the config"),
-      el("span", {class: "pill"}, "MIT license")));
+      el("span", {class: "pill"}, "Works with any cable mod"), el("span", {class: "pill"}, "Every number in the config")));
   }],
   output: [1920, 1080, (r) => {
     r.style.cssText += "display:flex;flex-direction:column;align-items:center;justify-content:center;gap:48px";
