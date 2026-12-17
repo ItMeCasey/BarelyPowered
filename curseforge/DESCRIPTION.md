@@ -1,5 +1,7 @@
 ![BarelyPowered](https://raw.githubusercontent.com/ItMeCasey/BarelyPowered/main/branding/banners/banner.png)
 
+[![Discord](https://img.shields.io/badge/Discord-Join-5865F2?logo=discord&logoColor=white)](https://discord.gg/6VBHgXSsUW)
+
 **Seven ways to make Forge Energy, batteries to store it, and cables to move it. No machines.**
 
 BarelyPowered adds power sources, batteries and energy cables, and no machines. Each generator pushes its energy into any block beside it that accepts Forge Energy, and cables from any mod can draw from it, so it slots into the pack you already have. Every source is tied to the world: the sun, the wind, a stream, a pool of lava.
