@@ -1,5 +1,8 @@
 blank_issues_enabled: false
 contact_links:
+  - name: No GitHub account? Report on Discord
+    url: https://discord.gg/6VBHgXSsUW
+    about: Post it in the mod's Discord channels instead.
   - name: How BarelyPowered works and what it covers
     url: https://itmecasey.com/wiki/barelypowered/
     about: Each generator, its recipe, the config file and how output is worked out. Read this first.

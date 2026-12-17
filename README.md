@@ -1,5 +1,7 @@
 # BarelyPowered
 
+[![Discord](https://img.shields.io/badge/Discord-Join-5865F2?logo=discord&logoColor=white)](https://discord.gg/6VBHgXSsUW) [![Wiki](https://img.shields.io/badge/Wiki-Read-2ea44f)](https://itmecasey.com/wiki/barelypowered/)
+
 ![BarelyPowered](branding/banners/banner.png)
 
 Power for Forge and NeoForge in Forge Energy (FE): seven generators, batteries in three tiers, and energy cables that ship as a separate module (BarelyCables) inside the jar. There are no machines. Each generator pushes power into any block next to it that accepts FE, and any cable mod can pull it out.
