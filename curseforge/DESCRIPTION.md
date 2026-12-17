@@ -55,7 +55,7 @@ Every output rate, tier multiplier and the weather, height and flow rules are in
 
 **More Barely mods**
 
-<a href="https://www.curseforge.com/minecraft/mc-mods/barely-storage"><img src="https://raw.githubusercontent.com/ItMeCasey/BarelyStorage/main/branding/thumbnail/thumbnail.png" alt="Barely Storage" width="360"></a> <a href="https://www.curseforge.com/minecraft/mc-mods/barely-crafting"><img src="https://raw.githubusercontent.com/ItMeCasey/BarelyCrafting/main/branding/thumbnail/thumbnail.png" alt="Barely Crafting" width="360"></a>
+<a href="https://www.curseforge.com/minecraft/mc-mods/barelystorage"><img src="https://raw.githubusercontent.com/ItMeCasey/BarelyStorage/main/branding/thumbnail/thumbnail.png" alt="Barely Storage" width="360"></a> <a href="https://www.curseforge.com/minecraft/mc-mods/barely-crafting"><img src="https://raw.githubusercontent.com/ItMeCasey/BarelyCrafting/main/branding/thumbnail/thumbnail.png" alt="Barely Crafting" width="360"></a>
 
 ---
 
