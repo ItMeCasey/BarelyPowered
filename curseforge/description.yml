@@ -1,0 +1,55 @@
+folder: BarelyPowered
+name: BarelyPowered
+discord: https://discord.gg/6VBHgXSsUW
+wiki: https://itmecasey.com/wiki/barelypowered/
+summary: Seven ways to make power, batteries to store it and cables to move it. No machines.
+intro: 'Every source is tied to the world: the sun, the wind, a stream, a pool of lava. Generators push Forge Energy into any block
+  beside them that accepts it, so they fit into the pack you already have.'
+sections:
+- header: generators
+  title: The generators
+  text: '- **Hand crank:** free and tiny. Right-click to turn it.
+
+    - **Combustion generator:** coal, charcoal, logs or planks, by hand, hopper or pipe. Three tiers.
+
+    - **Lava generator:** lava by bucket or pipe, for a lot of power. Three tiers.
+
+    - **Solar panel:** follows the day and dims in rain. Tier 2 keeps a small output at night.
+
+    - **Wind turbine:** a tower with a turning 3D rotor. Output rises with build height. Two tiers.
+
+    - **Water wheel:** runs on flowing water. Output follows the flow.
+
+    - **Geothermal generator:** steady power from lava and magma touching it. No fuel.'
+- header: features
+  title: Storage and cables
+  text: '- **Batteries:** 100,000 to 1,600,000 FE in three tiers. Set each face to in, out, both or off. A broken battery keeps its
+    charge.
+
+    - **Energy cables:** 400 to 6,400 FE per tick in three tiers, with a switch for every side.
+
+    - **Readouts:** right-click a generator with an empty hand to see its output, stored energy, fuel left and why it is running slow.'
+- header: config
+  title: Settings
+  text: 'Every output rate, tier multiplier and the weather, height and flow rules are in one file: `config/barelypowered-common.toml`.'
+- header: compat
+  title: Compatibility
+  text: '- Any mod''s machines, pipes and cables that use Forge Energy
+
+    - BEI, JEI, REI and EMI
+
+    - Show Me What This Is and Jade, for output, fuel and battery info in the world
+
+    - ModJS scripting'
+faq:
+- - Does it need to be on the server?
+  - Yes, on the server and on every client.
+- - Does it need another mod?
+  - No. Everything listed under Compatibility is optional.
+- - Can I use it in my modpack?
+  - Yes.
+series: Barely
+related:
+- BarelyStorage
+- BarelyCrafting
+- BarelyPipes
