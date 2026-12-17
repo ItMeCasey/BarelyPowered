@@ -235,7 +235,7 @@ const ASSETS = {
     r.append(el("div", {class: "tag", style: "font-size:24px"}, "Illustration drawn for this page. Every number can be changed in the config file."));
   }],
 };
-for (const [k, label] of Object.entries({features: "Features", generators: "The generators", config: "Settings", compat: "Compatibility", faq: "FAQ"})) {
+for (const [k, label] of Object.entries({features: "Features", generators: "The generators", config: "Settings", compat: "Compatibility", faq: "FAQ", more: "More Barely mods"})) {
   ASSETS["h_" + k] = [800, 46, (r) => {
     r.style.cssText += "display:flex;align-items:center;gap:14px;padding:0 16px;border-top:2px solid var(--gold)";
     r.append(iconImg(30));

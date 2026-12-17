@@ -21,7 +21,7 @@ ASSETS = {
     "social": (1280, 640, 1),
     "features": (800, 292, 2),
     "output": (1920, 1080, 1),
-    **{f"h_{k}": (800, 46, 2) for k in ("features", "generators", "config", "compat", "faq")},
+    **{f"h_{k}": (800, 46, 2) for k in ("features", "generators", "config", "compat", "faq", "more")},
 }
 
 OUT.mkdir(parents=True, exist_ok=True)
