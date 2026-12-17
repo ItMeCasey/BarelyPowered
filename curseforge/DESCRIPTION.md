@@ -1,6 +1,6 @@
 ![BarelyPowered](https://raw.githubusercontent.com/ItMeCasey/BarelyPowered/main/branding/banners/banner.png)
 
-[![Discord](https://img.shields.io/badge/Discord-Join-5865F2?logo=discord&logoColor=white)](https://discord.gg/6VBHgXSsUW) [![Wiki](https://img.shields.io/badge/Wiki-Read-2ea44f)](https://itmecasey.com/wiki/barelypowered/)
+[![Discord](https://img.shields.io/badge/Discord-Join-5865F2?logo=discord&logoColor=white)](https://discord.gg/6VBHgXSsUW) [![Wiki](https://img.shields.io/badge/Wiki-Read-2ea44f)](https://itmecasey.com/wiki/barelypowered/) [![GitHub](https://img.shields.io/badge/GitHub-Source-181717?logo=github&logoColor=white)](https://github.com/ItMeCasey/BarelyPowered)
 
 **Seven ways to make power, batteries to store it and cables to move it. No machines.**
 
@@ -44,5 +44,3 @@ Every output rate, tier multiplier and the weather, height and flow rules are in
 ![More Barely mods](https://raw.githubusercontent.com/ItMeCasey/BarelyPowered/main/branding/banners/h_more.png)
 
 <a href="https://www.curseforge.com/minecraft/mc-mods/barelystorage"><img src="https://raw.githubusercontent.com/ItMeCasey/BarelyStorage/main/branding/thumbnail/thumbnail.png" alt="Barely Storage" width="230"></a>&nbsp;&nbsp;&nbsp;<a href="https://www.curseforge.com/minecraft/mc-mods/barely-crafting"><img src="https://raw.githubusercontent.com/ItMeCasey/BarelyCrafting/main/branding/thumbnail/thumbnail.png" alt="Barely Crafting" width="230"></a>&nbsp;&nbsp;&nbsp;<a href="https://www.curseforge.com/minecraft/mc-mods/barely-pipes"><img src="https://raw.githubusercontent.com/ItMeCasey/BarelyPipes/main/branding/thumbnail/thumbnail.png" alt="Barely Pipes" width="230"></a>
-
-**[Source and issues on GitHub](https://github.com/ItMeCasey/BarelyPowered)**
