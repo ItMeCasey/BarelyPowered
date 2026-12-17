@@ -157,8 +157,10 @@ function iconImg(px) { return el("img", {class: "icon", src: "../icon/icon_512.p
 
 // ---------- block art, straight from the mod's own textures (first frame of each animation) ----------
 const TEX = "../../common/src/main/resources/assets/barelypowered/textures/block/";
+// Flat art for blocks that became 3D models, kept here for the banners.
+const RETIRED = new Set(["solar_panel_1_front", "solar_panel_2_front_on", "wind_turbine_2_front_on"]);
 function block(name, px) {
-  return el("div", {style: `width:${px}px;height:${px}px;background:url(${TEX}${name}.png) 0 0 / 100% auto no-repeat;image-rendering:pixelated;box-shadow:0 10px 24px rgba(0,0,0,.5)`});
+  return el("div", {style: `width:${px}px;height:${px}px;background:url(${RETIRED.has(name) ? "tiles/" : TEX}${name}.png) 0 0 / 100% auto no-repeat;image-rendering:pixelated;box-shadow:0 10px 24px rgba(0,0,0,.5)`});
 }
 const GENS = [
   ["hand_crank_front_on", "Hand Crank", "Free power for the first machines"],
@@ -214,16 +216,14 @@ const ASSETS = {
     r.append(pixelText("BarelyPowered", 9));
     r.append(el("div", {class: "tag"}, "Generators. No cables, no machines, just power."));
   }],
-  features: [1920, 1080, (r) => {
-    r.style.cssText += "display:flex;flex-direction:column;align-items:center;justify-content:center;padding:30px 70px;gap:44px";
-    r.append(el("div", {style: "display:flex;align-items:center;gap:36px"}, iconImg(130),
-      el("div", {style: "display:flex;flex-direction:column;gap:16px"}, pixelText("BarelyPowered", 9),
-        el("div", {class: "tag"}, "Seven ways to make power, and every one of them moves with the world"))));
-    const grid = el("div", {style: "display:flex;flex-wrap:wrap;gap:40px 36px;justify-content:center;max-width:1760px"});
-    for (const g of GENS) grid.append(card(g, 130, 1.12));
-    r.append(grid);
-    r.append(el("div", {class: "meta"},
-      el("span", {class: "pill"}, "Works with any cable mod"), el("span", {class: "pill"}, "Every number in the config")));
+  features: [800, 292, (r) => {
+    r.style.cssText += "display:grid;grid-template-columns:1fr 1fr;gap:14px 20px;padding:18px 22px;align-content:center;box-sizing:border-box";
+    for (const g of GENS) {
+      r.append(el("div", {style: "display:flex;align-items:center;gap:14px"}, block(g[0], 52),
+        el("div", {style: "display:flex;flex-direction:column;gap:2px"},
+          el("b", {style: "font-size:17px;color:#f4f2ff"}, g[1]),
+          el("span", {style: "font-size:13px;line-height:1.25;color:#a9a4c8"}, g[2]))));
+    }
   }],
   output: [1920, 1080, (r) => {
     r.style.cssText += "display:flex;flex-direction:column;align-items:center;justify-content:center;gap:48px";
