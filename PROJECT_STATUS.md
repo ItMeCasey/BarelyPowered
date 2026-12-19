@@ -1,6 +1,6 @@
 # Project Status
 <!-- status-format: 1 -->
-Updated: 2026-11-14
+Updated: 2026-12-11
 Summary: Seven generators, three tiers of batteries and a self-contained BarelyCables cable module on all eight Forge and NeoForge layers, released through 2026.11.3 (tall wind towers, bigger tier 2 solar, hopper and pipe feeding, balance fixes); open items are things that need a person, another mod's build, or a launcher install; 2026.11.4 (ModJS scripting, no hint text) is built and committed locally, not yet released; 2026.11.5 (standard .toml config with migration) is built and committed locally, not yet released.
 Spend: none
 
@@ -102,3 +102,6 @@ Spend: none
 - [x] Wiki deployed and checked live: on 2026-11-09 all 18 pages, mod.json and the images were byte-identical to the local draft before the audit fixes (w:1)
 - [x] Wiki audit fixes of 2026-11-09 deployed: checked on 2026-11-09 that every page and mod.json on itmecasey.com is identical to the local draft except known-gaps (w:1)
 - [x] Wiki known-gaps sentence about the BarelyStorage run deployed (the Project Manager deployed it, 2026-11-09) (w:1)
+
+## Gallery
+- [x] CurseForge gallery sheets: four 1600x900 sheets in gallery/ (wind turbines, solar panels, generators, batteries and hand crank), built from a clean gallery tour on NeoForge 26.3 and uploaded to the CurseForge Media tab (w:2)

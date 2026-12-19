@@ -1,0 +1,108 @@
+{
+  "curseforgeProject": "1785309",
+  "mediaPage": "https://authors.curseforge.com/#/projects/1785309/media",
+  "images": [
+    {
+      "file": "water_wheel.png",
+      "title": "Water Wheel",
+      "description": "A water wheel generates electricity from flowing water.",
+      "uploaded": null
+    },
+    {
+      "file": "solar_panel_2.png",
+      "title": "Advanced Solar Panel",
+      "description": "The advanced solar panel produces more power through the day and retains a small output at night.",
+      "uploaded": null
+    },
+    {
+      "file": "battery_steel.png",
+      "title": "Steel Battery",
+      "description": "Stores energy from generators and supplies it to connected machines and cables.",
+      "uploaded": null
+    },
+    {
+      "file": "wind_turbine_1.png",
+      "title": "Wind Turbine",
+      "description": "A wind turbine converts open-sky wind into power. Tier 1 builds a three-block-tall tower with a rotor above the generator.",
+      "uploaded": null
+    },
+    {
+      "file": "wind_turbine_2.png",
+      "title": "Advanced Wind Turbine",
+      "description": "The advanced turbine stands five blocks tall, raising its larger rotor above open terrain to catch stronger wind.",
+      "uploaded": null
+    },
+    {
+      "file": "solar_panel_1.png",
+      "title": "Solar Panel",
+      "description": "This panel generates electricity from daylight and needs a clear view of the sky.",
+      "uploaded": null
+    },
+    {
+      "file": "combustion_generator_stone.png",
+      "title": "Stone Combustion Generator",
+      "description": "A fuel-fired generator burns coal, charcoal or burnable wood to produce electricity.",
+      "uploaded": null
+    },
+    {
+      "file": "combustion_generator_iron.png",
+      "title": "Iron Combustion Generator",
+      "description": "A fuel-fired generator burns coal, charcoal or burnable wood to produce electricity.",
+      "uploaded": null
+    },
+    {
+      "file": "combustion_generator_steel.png",
+      "title": "Steel Combustion Generator",
+      "description": "A fuel-fired generator burns coal, charcoal or burnable wood to produce electricity.",
+      "uploaded": null
+    },
+    {
+      "file": "lava_generator_stone.png",
+      "title": "Stone Lava Generator",
+      "description": "This generator uses lava as fuel and stores it in an internal tank.",
+      "uploaded": null
+    },
+    {
+      "file": "lava_generator_iron.png",
+      "title": "Iron Lava Generator",
+      "description": "This generator uses lava as fuel and stores it in an internal tank.",
+      "uploaded": null
+    },
+    {
+      "file": "lava_generator_steel.png",
+      "title": "Steel Lava Generator",
+      "description": "This generator uses lava as fuel and stores it in an internal tank.",
+      "uploaded": null
+    },
+    {
+      "file": "hand_crank.png",
+      "title": "Hand Crank",
+      "description": "The hand crank supplies a small amount of stored energy when a player turns it.",
+      "uploaded": null
+    },
+    {
+      "file": "geothermal_generator.png",
+      "title": "Geothermal Generator",
+      "description": "The geothermal generator uses heat from a hot block below it to produce electricity.",
+      "uploaded": null
+    },
+    {
+      "file": "battery_basic.png",
+      "title": "Basic Battery",
+      "description": "Stores energy from generators and supplies it to connected machines and cables.",
+      "uploaded": null
+    },
+    {
+      "file": "battery_iron.png",
+      "title": "Iron Battery",
+      "description": "Stores energy from generators and supplies it to connected machines and cables.",
+      "uploaded": null
+    },
+    {
+      "file": "items.png",
+      "title": "Barely Powered items",
+      "description": "",
+      "uploaded": null
+    }
+  ]
+}
