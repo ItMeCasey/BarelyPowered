@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026.12.1 (neoforge-26.1.2, neoforge-26.2, neoforge-26.3)
+
+- Fixed: a warning screen about the logo appeared at startup.
+
 ## 2026.11.5
 
 - Settings now live in the loader's standard config file, `config/barelypowered-common.toml`, with a comment, the default and the allowed range above every entry, and an in-game config screen on NeoForge (Mods, BarelyPowered, Config). The tier multipliers are one entry per tier (stone, iron, steel) instead of a comma list.
