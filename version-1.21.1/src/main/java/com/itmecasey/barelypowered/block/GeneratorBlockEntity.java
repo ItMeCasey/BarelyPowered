@@ -440,7 +440,7 @@ public class GeneratorBlockEntity extends BlockEntity {
                 for (int dy = 0; dy <= 1; dy++) {
                     p.set(pos.getX() + dx, pos.getY() + com.itmecasey.barelypowered.Tiers.windHeight(tier) - 1 + dy, pos.getZ() + dz);
                     total++;
-                    if (level.hasChunkAt(p) && !level.getBlockState(p).getCollisionShape(level, p).isEmpty()) {
+                    if (level.hasChunk(p.getX() >> 4, p.getZ() >> 4) && !level.getBlockState(p).getCollisionShape(level, p).isEmpty()) {
                         solid++;
                     }
                 }
@@ -456,7 +456,7 @@ public class GeneratorBlockEntity extends BlockEntity {
                         continue;
                     }
                     p.set(pos.getX() + dx, pos.getY() + dy, pos.getZ() + dz);
-                    if (level.hasChunkAt(p) && level.getBlockState(p).getBlock() instanceof GeneratorBlock g && g.kind() == Kind.WIND) {
+                    if (level.hasChunk(p.getX() >> 4, p.getZ() >> 4) && level.getBlockState(p).getBlock() instanceof GeneratorBlock g && g.kind() == Kind.WIND) {
                         others++;
                     }
                 }

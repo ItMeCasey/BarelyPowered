@@ -45,7 +45,7 @@ public final class ScriptWorld implements PowerApi.World {
         }
         for (ServerLevel l : s.getAllLevels()) {
             if (dimensionId(l).equals(dimension)) {
-                return l.hasChunkAt(new BlockPos(x, y, z)) ? l : null;
+                return l.hasChunk(x >> 4, z >> 4) ? l : null;
             }
         }
         return null;
