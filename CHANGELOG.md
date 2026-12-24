@@ -1,8 +1,9 @@
 # Changelog
 
-## 2026.12.1 (neoforge-26.1.2, neoforge-26.2, neoforge-26.3)
+## 2026.12.1
 
-- Fixed: a warning screen about the logo appeared at startup.
+- Fixed: a warning screen about the logo appeared at startup on NeoForge 26.1.2, 26.2 and 26.3.
+- Replaced calls that Minecraft has deprecated.
 
 ## 2026.11.5
 
