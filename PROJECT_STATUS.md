@@ -1,6 +1,6 @@
 # Project Status
 <!-- status-format: 1 -->
-Updated: 2026-12-24
+Updated: 2026-12-25
 Summary: Seven generators, three tiers of batteries and a self-contained BarelyCables cable module on all eight Forge and NeoForge layers, released through 2026.11.3 (tall wind towers, bigger tier 2 solar, hopper and pipe feeding, balance fixes); open items are things that need a person, another mod's build, or a launcher install; 2026.11.4 (ModJS scripting, no hint text) is built and committed locally, not yet released; 2026.11.5 (standard .toml config with migration) is built and committed locally, not yet released.
 Spend: none
 
@@ -111,4 +111,4 @@ Spend: none
 - [x] Code review by an independent reviewer, findings fixed (w:1)
 - [x] Jar check and server start with the log read, on 8 builds (w:1)
 - [x] Client start and joining a server with the log read, on 8 builds (w:2)
-- [ ] Released as 2026.12.1 (w:1)
+- [x] Released as 2026.12.1 (w:1)
